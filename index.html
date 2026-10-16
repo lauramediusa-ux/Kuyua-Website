@@ -944,6 +944,71 @@
       }
     }
 
+    /* ─── MOBILE ─────────────────────────────────────────── */
+    html, body { overflow-x: hidden; }
+
+    @media (max-width: 900px) {
+      .step-row { grid-template-columns: 1fr; gap: 28px; }
+      .step-row.rev { direction: ltr; }
+      .steps-list { gap: 64px; }
+      .features-split { grid-template-columns: 1fr; margin: 0 24px 72px; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .news-grid { grid-template-columns: 1fr; }
+      .ft-top { grid-template-columns: 1fr; gap: 40px; }
+      .ft-right { align-items: flex-start; }
+    }
+
+    @media (max-width: 640px) {
+      /* navbar: keep logo, flags and login; hide text links */
+      .navbar { padding: 14px 20px; }
+      .navbar-logo svg { height: 24px; }
+      .navbar-right { gap: 12px; }
+      .nav-links { display: none; }
+      .btn-login { padding: 8px 18px; font-size: 13px; }
+      .lang-toggle { font-size: 12px; padding: 3px 4px; }
+      .lang-toggle span { padding: 3px 7px; }
+
+      /* hero */
+      .hero { padding: 48px 20px 40px; }
+      .hero-headline { font-size: clamp(34px, 10.5vw, 52px); letter-spacing: -1.5px; margin-bottom: 20px; }
+      .hero-sub { font-size: 18px; }
+      .hero-placeholder-wrap { margin-top: 40px; }
+      .hero-placeholder { border-radius: 14px; }
+      .hero-popup { padding: 22px; border-radius: 18px; }
+      .hero-popup p { font-size: 16px; margin-bottom: 18px; }
+
+      /* logos + compliance */
+      .logos-bar { padding: 28px 20px; gap: 18px 28px; margin-top: 48px; }
+      .compliance-bar { padding: 32px 20px; gap: 24px 20px; }
+
+      /* how it works */
+      .how-section { padding: 64px 20px; }
+      .how-section > h2 { font-size: clamp(28px, 8.5vw, 40px); margin-bottom: 56px; }
+      .step-title { font-size: 24px; }
+      .step-desc { font-size: 14.5px; }
+
+      /* feature cards */
+      .features-split { margin: 0 16px 64px; gap: 16px; }
+      .feat-card { padding: 36px 22px; }
+      .feat-title { font-size: 26px; }
+      .feat-desc { font-size: 14px; margin-bottom: 28px; }
+      .feat-visual { margin-bottom: 32px; }
+
+      /* reviews / newsroom (currently hidden, ready for later) */
+      .reviews { padding: 64px 20px; }
+      .newsroom { padding: 56px 20px 72px; }
+
+      /* CTA form */
+      .cta-section { padding: 64px 20px; }
+      .cta-section h2 { font-size: clamp(28px, 8.5vw, 40px); }
+      .cta-form { max-width: 100%; }
+      .cta-form input { font-size: 16px; } /* stops iOS zoom-on-focus */
+
+      /* footer */
+      footer { padding: 56px 24px 0; }
+      .ft-wordmark { margin-top: 72px; }
+    }
+
   </style>
 </head>
 <body>
