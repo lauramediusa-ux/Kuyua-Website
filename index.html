@@ -223,22 +223,33 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 52px;
-      padding: 36px 60px;
+      gap: 48px;
+      padding: 40px 60px;
       border-top: 1px solid #F0F0F0;
       border-bottom: 1px solid #F0F0F0;
       margin-top: 80px;
       flex-wrap: wrap;
     }
 
-    .logo-item {
+    .logos-title {
+      flex: 0 0 100%;
+      text-align: center;
       font-family: 'Poppins', sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      color: #C8C8C8;
-      letter-spacing: 0.5px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
+      color: #9A9A9A;
+      margin: 0 0 6px;
     }
+
+    .logo-item {
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      filter: opacity(0.4);
+    }
+    .logo-item:hover { filter: opacity(0.85); }
 
     /* ─── HOW DOES IT WORK ───────────────────────────────── */
     .how-section {
@@ -978,7 +989,8 @@
       .hero-popup p { font-size: 16px; margin-bottom: 18px; }
 
       /* logos + compliance */
-      .logos-bar { padding: 28px 20px; gap: 18px 28px; margin-top: 48px; }
+      .logos-bar { padding: 28px 20px; gap: 22px 28px; margin-top: 48px; }
+      .logo-item { max-height: 30px; }
       .compliance-bar { padding: 32px 20px; gap: 24px 20px; }
 
       /* how it works */
@@ -1074,12 +1086,14 @@
 
 <!-- ════════════════════ LOGOS ════════════════════ -->
 <div class="logos-bar">
-  <span class="logo-item">Metro</span>
-  <span class="logo-item">Jungheinrich</span>
-  <span class="logo-item">Audi</span>
-  <span class="logo-item">Allianz</span>
-  <span class="logo-item">Siemens</span>
-  <span class="logo-item">SFDR</span>
+  <p class="logos-title">Clients and partners</p>
+  <img class="logo-item" src="logos/siemens.png" alt="Siemens" style="height:20px" loading="lazy">
+  <img class="logo-item" src="logos/volkswagen.png" alt="Volkswagen" style="height:46px" loading="lazy">
+  <img class="logo-item" src="logos/mercedes-benz.png" alt="Mercedes-Benz" style="height:56px" loading="lazy">
+  <img class="logo-item" src="logos/melitta.png" alt="Melitta" style="height:40px" loading="lazy">
+  <img class="logo-item" src="logos/marc-o-polo.png" alt="Marc O'Polo" style="height:20px" loading="lazy">
+  <img class="logo-item" src="logos/jungheinrich.png" alt="Jungheinrich" style="height:22px" loading="lazy">
+  <img class="logo-item" src="logos/siemens-energy.png" alt="Siemens Energy" style="height:40px" loading="lazy">
 </div>
 
 <!-- ════════════════════ HOW DOES IT WORK ════════════════════ -->
